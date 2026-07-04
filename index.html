@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Table Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Truth Table Generator</h1>
+            <button id="infoBtn" class="outline-btn">Info</button>
+        </header>
+
+        <main>
+            <p class="subtitle">Enter a Boolean expression like: A AND (B OR C))</p>
+            
+            <div class="input-group">
+                <input type="text" id="logicInput" placeholder="A AND B..." autocomplete="off">
+                <button id="generateBtn" class="primary-btn">Generate</button>
+            </div>
+
+            <div id="tableContainer">
+                </div>
+        </main>
+    </div>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>About this app:</h2>
+            <p>This minimalist utility is designed for CSE students to instantly generate truth tables for digital logic design coursework without doing manual binary calculations.</p>
+            
+            <h3>How to Use:</h3>
+            <ul>
+                <li>Use capital letters (A, B, C, etc.) for variables.</li>
+                <li>Use operators: <strong>AND</strong>, <strong>OR</strong>, <strong>NOT</strong>.</li>
+                <li>Use parentheses <strong>( )</strong> to group your logic.</li>
+            </ul>
+            <p><em>Example:</em> (A AND B) OR (NOT C)</p>
+            <P><small>Thank you for using my utility tool ^ ^<br>-Tauhid Amin Taj(2023-2-60-063)</small></P>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
